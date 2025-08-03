@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h2>FORM</h2>
+   <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="full_name" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" min="0" max="150"><br><br>
+
+        <label for="dob">DOB:</label>
+        <input type="date" name="dob" id="dob"><br><br>
+
+        <label for="profile">Profile Pic:</label>
+        <input type="file" name="profile" id="profile"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+<label for="Hobbies">Hobbies: </label>
+<input type="checkbox" name="hobbies" id="hobbies" value="Reading">Reading
+<input type="checkbox" name="hobbies" id="hobbies" value="Writing">Writing
+<br><br>
+<label for="Country">Country:</label>
+<select name="country" id="country">
+    <option selected disabled>Select an option</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="uk"> UK</option>
+    </select> <br><br>
+
+
+<label for="message">Message</label>
+<input type="text" name="message" id="message" size="50"><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+   </form>
+</body>
+</html>
